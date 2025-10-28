@@ -95,3 +95,29 @@ footer {
   opacity: 0.8;
   margin-top: 20px;
 }
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+
+  .container {
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  h1, h2 {
+    font-size: 1.4em;
+    text-align: center;
+  }
+
+  input[type="text"], button, .skill-btn {
+    width: 100%;
+    font-size: 1em;
+    margin-top: 10px;
+  }
+
+  .question {
+    font-size: 0.95em;
+  }
+}
