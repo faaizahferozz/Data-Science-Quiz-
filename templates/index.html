@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Pick a Quiz</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #1f4037 0%, #99f2c8 100%);
+      color: white;
+      height: 100vh;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      border-radius: 16px;
+      padding: 40px;
+      width: 350px;
+      text-align: center;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    }
+
+    h1 {
+      margin-bottom: 20px;
+      font-size: 24px;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 25px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+
+    .skill-btn {
+      background: white;
+      color: #077341;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 20px;
+      margin: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .skill-btn:hover {
+      background: #54585f;
+      color: white;
+      transform: translateY(-3px);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1> Welcome. Pick a Skill</h1>
+
+    <label for="username">Enter your name:</label>
+    <input type="text" id="username" placeholder="Your name" required>
+
+    <h2>Select a Skill:</h2>
+    <div class="skills">
+      {% for s in skills %}
+        <button class="skill-btn" onclick="startQuiz('{{ s }}')">{{ s }}</button>
+      {% endfor %}
+    </div>
+  </div>
+
+  <script>
+    function startQuiz(skill) {
+      const username = document.getElementById('username').value;
+      if (!username) {
+        alert('Please enter your name first!');
+        return;
+      }
+      window.location.href = `/quiz?skill=${skill}&username=${encodeURIComponent(username)}`;
+    }
+  </script>
+ 
+</body>
+</html>

@@ -1,0 +1,61 @@
+[
+  {"prompt": "Which library is Pandas built on top of?", "option_a": "NumPy", "option_b": "Matplotlib", "option_c": "SciPy", "option_d": "Seaborn", "correct": "A"},
+  {"prompt": "What is the primary data structure in Pandas?", "option_a": "Series", "option_b": "Array", "option_c": "Dictionary", "option_d": "List", "correct": "A"},
+  {"prompt": "Which Pandas object is 2-dimensional and labeled?", "option_a": "Series", "option_b": "DataFrame", "option_c": "Array", "option_d": "Panel", "correct": "B"},
+  {"prompt": "Which function reads a CSV file into Pandas?", "option_a": "pd.read()", "option_b": "pd.read_csv()", "option_c": "pd.load_csv()", "option_d": "pd.csv_read()", "correct": "B"},
+  {"prompt": "Which method displays the first 5 rows of a DataFrame?", "option_a": "df.show()", "option_b": "df.top()", "option_c": "df.head()", "option_d": "df.first()", "correct": "C"},
+  
+  {"prompt": "Type the Pandas function to read an Excel file", "type": "input", "correct": "read_excel"},
+  {"prompt": "Type the Pandas function to save a DataFrame as CSV", "type": "input", "correct": "to_csv"},
+  {"prompt": "Type the method to get column names of a DataFrame", "type": "input", "correct": "columns"},
+  {"prompt": "Type the method to drop missing values", "type": "input", "correct": "dropna"},
+  {"prompt": "Type the method to fill missing values", "type": "input", "correct": "fillna"},
+
+  {"prompt": "Which function concatenates two DataFrames?", "option_a": "pd.merge()", "option_b": "pd.concat()", "option_c": "pd.combine()", "option_d": "pd.join()", "correct": "B"},
+  {"prompt": "Which method returns the number of rows and columns?", "option_a": "df.shape", "option_b": "df.size", "option_c": "df.length()", "option_d": "df.count()", "correct": "A"},
+  {"prompt": "Which method gives summary statistics?", "option_a": "df.stats()", "option_b": "df.describe()", "option_c": "df.summary()", "option_d": "df.info()", "correct": "B"},
+  {"prompt": "Which function merges two DataFrames based on a column?", "option_a": "pd.concat()", "option_b": "pd.join()", "option_c": "pd.merge()", "option_d": "pd.bind()", "correct": "C"},
+  {"prompt": "Which method returns column data types?", "option_a": "df.describe()", "option_b": "df.types()", "option_c": "df.dtypes", "option_d": "df.datatypes()", "correct": "C"},
+
+  {"prompt": "Type the Pandas method to select a column named 'Age'", "type": "input", "correct": "df['Age']"},
+  {"prompt": "Type the Pandas method to rename columns", "type": "input", "correct": "rename"},
+  {"prompt": "Type the Pandas method to reset index", "type": "input", "correct": "reset_index"},
+  {"prompt": "Type the Pandas method to sort DataFrame by a column", "type": "input", "correct": "sort_values"},
+  {"prompt": "Type the Pandas method to get unique values of a column", "type": "input", "correct": "unique"},
+
+  {"prompt": "Which function checks for null values?", "option_a": "isna()", "option_b": "isnull()", "option_c": "checknull()", "option_d": "notnull()", "correct": "B"},
+  {"prompt": "Which method combines DataFrames based on index?", "option_a": "merge", "option_b": "join", "option_c": "concat", "option_d": "stack", "correct": "B"},
+  {"prompt": "Which method removes duplicate rows?", "option_a": "drop_duplicates()", "option_b": "remove_duplicates()", "option_c": "clean()", "option_d": "dropna()", "correct": "A"},
+  {"prompt": "Which attribute gives a quick view of DataFrame info?", "option_a": "df.describe()", "option_b": "df.info()", "option_c": "df.summary()", "option_d": "df.detail()", "correct": "B"},
+  {"prompt": "Which method is used to group data by columns?", "option_a": "group()", "option_b": "groupby()", "option_c": "aggregate()", "option_d": "cluster()", "correct": "B"},
+
+  {"prompt": "Type the method to count number of non-null values in each column", "type": "input", "correct": "count"},
+  {"prompt": "Type the method to get the last 5 rows", "type": "input", "correct": "tail"},
+  {"prompt": "Type the method to change column order", "type": "input", "correct": "reindex"},
+  {"prompt": "Type the method to create a DataFrame from a dictionary", "type": "input", "correct": "pd.DataFrame"},
+  {"prompt": "Type the method to convert a DataFrame to NumPy array", "type": "input", "correct": "to_numpy"},
+
+  {"prompt": "Which method calculates correlation between columns?", "option_a": "df.relate()", "option_b": "df.corr()", "option_c": "df.coef()", "option_d": "df.rel()", "correct": "B"},
+  {"prompt": "Which method converts categorical variables into dummy variables?", "option_a": "get_dummies()", "option_b": "dummy()", "option_c": "encode()", "option_d": "onehot()", "correct": "A"},
+  {"prompt": "Which Pandas function is used for pivot tables?", "option_a": "pivot_table()", "option_b": "pivot()", "option_c": "melt()", "option_d": "stack()", "correct": "A"},
+  {"prompt": "Which function reshapes data from wide to long?", "option_a": "unstack()", "option_b": "melt()", "option_c": "pivot()", "option_d": "stack()", "correct": "B"},
+  {"prompt": "Which function stacks columns into rows?", "option_a": "stack()", "option_b": "melt()", "option_c": "combine()", "option_d": "pivot()", "correct": "A"},
+
+  {"prompt": "Type the method to calculate mean for each numeric column", "type": "input", "correct": "mean"},
+  {"prompt": "Type the Pandas method to remove rows with NaN in 'Age'", "type": "input", "correct": "df.dropna(subset=['Age'])"},
+  {"prompt": "Type the Pandas method to convert a column to datetime", "type": "input", "correct": "pd.to_datetime"},
+  {"prompt": "Type the Pandas function to read data from SQL", "type": "input", "correct": "read_sql"},
+  {"prompt": "Type the Pandas method to set an existing column as index", "type": "input", "correct": "set_index"},
+
+  {"prompt": "Which method combines rows with same index labels?", "option_a": "groupby()", "option_b": "aggregate()", "option_c": "combine_first()", "option_d": "concat()", "correct": "C"},
+  {"prompt": "Which method transposes a DataFrame?", "option_a": "transpose()", "option_b": "T", "option_c": "flip()", "option_d": "rotate()", "correct": "B"},
+  {"prompt": "Which method gives the total number of elements?", "option_a": "df.length()", "option_b": "df.size", "option_c": "df.shape", "option_d": "df.count()", "correct": "B"},
+  {"prompt": "Which method drops a specific column?", "option_a": "drop()", "option_b": "remove()", "option_c": "delete()", "option_d": "pop()", "correct": "A"},
+  {"prompt": "Which Pandas version introduced the 'explode' method?", "option_a": "0.23", "option_b": "0.25", "option_c": "1.0", "option_d": "1.2", "correct": "B"},
+
+  {"prompt": "Type the Pandas function to convert DataFrame to JSON", "type": "input", "correct": "to_json"},
+  {"prompt": "Type the Pandas method to iterate over rows", "type": "input", "correct": "iterrows"},
+  {"prompt": "Type the Pandas function to concatenate along columns", "type": "input", "correct": "pd.concat(..., axis=1)"},
+  {"prompt": "Type the Pandas method to find max value in a column", "type": "input", "correct": "max"},
+  {"prompt": "Type the Pandas method to rename index labels", "type": "input", "correct": "rename_axis"}
+]

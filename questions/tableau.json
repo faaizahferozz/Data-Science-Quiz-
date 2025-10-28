@@ -1,0 +1,61 @@
+[
+  {"prompt": "Tableau is primarily used for?", "option_a": "Data visualization", "option_b": "Database management", "option_c": "Machine learning", "option_d": "Web development", "correct": "A"},
+  {"prompt": "What is the file extension for Tableau workbooks?", "option_a": ".twb", "option_b": ".twbx", "option_c": ".tbl", "option_d": ".tw", "correct": "A"},
+  {"prompt": "Which Tableau file type includes the data source?", "option_a": ".twb", "option_b": ".twbx", "option_c": ".tds", "option_d": ".tdsx", "correct": "B"},
+  {"prompt": "What is the purpose of a data extract (.hyper) file?", "option_a": "To store data locally for faster performance", "option_b": "To connect live to data sources", "option_c": "To store visualizations", "option_d": "To save dashboard layouts", "correct": "A"},
+  {"prompt": "Which pane shows the dimensions and measures in Tableau?", "option_a": "Data pane", "option_b": "Analytics pane", "option_c": "Marks pane", "option_d": "Filters pane", "correct": "A"},
+  
+  {"prompt": "Type the shortcut to open a new worksheet in Tableau", "type": "input", "correct": "Ctrl + M"},
+  {"prompt": "Type the name of the area where visualizations appear", "type": "input", "correct": "canvas"},
+  {"prompt": "Type the function used to calculate total sales", "type": "input", "correct": "SUM"},
+  {"prompt": "Type the keyword used to create calculated fields", "type": "input", "correct": "calculated field"},
+  {"prompt": "Type the area where you can drag fields to filter data", "type": "input", "correct": "Filters shelf"},
+
+  {"prompt": "Which field type contains numeric data?", "option_a": "Measure", "option_b": "Dimension", "option_c": "Category", "option_d": "Filter", "correct": "A"},
+  {"prompt": "Which field type is typically discrete?", "option_a": "Measure", "option_b": "Dimension", "option_c": "Calculated", "option_d": "Parameter", "correct": "B"},
+  {"prompt": "What is the difference between .twb and .twbx?", "option_a": ".twbx includes data", "option_b": ".twb includes images", "option_c": ".twb includes data extracts", "option_d": "No difference", "correct": "A"},
+  {"prompt": "Which join type keeps all records from the left table?", "option_a": "Left Join", "option_b": "Right Join", "option_c": "Inner Join", "option_d": "Full Outer Join", "correct": "A"},
+  {"prompt": "Which Tableau feature allows users to interact with filters?", "option_a": "Dashboard Actions", "option_b": "Story Points", "option_c": "Parameters", "option_d": "Sets", "correct": "A"},
+
+  {"prompt": "Type the function to compute percentage of total", "type": "input", "correct": "WINDOW_SUM(SUM([Field]))/SUM([Field])"},
+  {"prompt": "Type the shelf where marks like color, size, and label are set", "type": "input", "correct": "Marks shelf"},
+  {"prompt": "Type the term for saving multiple worksheets in one view", "type": "input", "correct": "Dashboard"},
+  {"prompt": "Type the term for creating a data story", "type": "input", "correct": "Story"},
+  {"prompt": "Type the area where data connections are managed", "type": "input", "correct": "Data Source tab"},
+
+  {"prompt": "Which chart is best for showing trends over time?", "option_a": "Line chart", "option_b": "Bar chart", "option_c": "Pie chart", "option_d": "Tree map", "correct": "A"},
+  {"prompt": "Which chart shows proportions of a whole?", "option_a": "Pie chart", "option_b": "Scatter plot", "option_c": "Histogram", "option_d": "Line chart", "correct": "A"},
+  {"prompt": "Which chart shows relationships between two measures?", "option_a": "Scatter plot", "option_b": "Histogram", "option_c": "Box plot", "option_d": "Bar chart", "correct": "A"},
+  {"prompt": "Which Tableau feature groups data dynamically?", "option_a": "Set", "option_b": "Group", "option_c": "Bin", "option_d": "Parameter", "correct": "A"},
+  {"prompt": "Which Tableau feature creates custom user input?", "option_a": "Parameter", "option_b": "Filter", "option_c": "Set", "option_d": "Calculated field", "correct": "A"},
+
+  {"prompt": "Type the term for combining multiple data sources", "type": "input", "correct": "Data blending"},
+  {"prompt": "Type the field type used for labels or categories", "type": "input", "correct": "Dimension"},
+  {"prompt": "Type the function to find average of sales", "type": "input", "correct": "AVG"},
+  {"prompt": "Type the function to get minimum value", "type": "input", "correct": "MIN"},
+  {"prompt": "Type the function to get maximum value", "type": "input", "correct": "MAX"},
+
+  {"prompt": "Which Tableau function returns running total?", "option_a": "RUNNING_SUM()", "option_b": "WINDOW_SUM()", "option_c": "TOTAL()", "option_d": "INDEX()", "correct": "A"},
+  {"prompt": "Which function ranks a field’s values?", "option_a": "RANK()", "option_b": "INDEX()", "option_c": "NTILE()", "option_d": "WINDOW_SUM()", "correct": "A"},
+  {"prompt": "Which function gets the previous row’s value?", "option_a": "LOOKUP()", "option_b": "PREVIOUS()", "option_c": "OFFSET()", "option_d": "LAST()", "correct": "A"},
+  {"prompt": "Which function returns the index of a mark?", "option_a": "INDEX()", "option_b": "RANK()", "option_c": "ROW_NUMBER()", "option_d": "FIRST()", "correct": "A"},
+  {"prompt": "Which chart is best for showing distribution?", "option_a": "Histogram", "option_b": "Bar chart", "option_c": "Line chart", "option_d": "Pie chart", "correct": "A"},
+
+  {"prompt": "Type the name of the pane that lets you drag charts to dashboards", "type": "input", "correct": "Objects pane"},
+  {"prompt": "Type the function to calculate rank of a field", "type": "input", "correct": "RANK"},
+  {"prompt": "Type the type of filter applied before aggregations", "type": "input", "correct": "Dimension filter"},
+  {"prompt": "Type the type of filter applied after aggregations", "type": "input", "correct": "Measure filter"},
+  {"prompt": "Type the function to get running average", "type": "input", "correct": "RUNNING_AVG"},
+
+  {"prompt": "Which Tableau component holds all sheets, dashboards, and stories?", "option_a": "Workbook", "option_b": "Project", "option_c": "Dashboard", "option_d": "Story", "correct": "A"},
+  {"prompt": "Which function calculates cumulative distribution?", "option_a": "CUME_DIST()", "option_b": "RUNNING_SUM()", "option_c": "RANK()", "option_d": "WINDOW_SUM()", "correct": "A"},
+  {"prompt": "Which shelf determines the visualization type?", "option_a": "Marks", "option_b": "Rows", "option_c": "Columns", "option_d": "Pages", "correct": "A"},
+  {"prompt": "Which feature enables page-wise animation?", "option_a": "Pages shelf", "option_b": "Filters shelf", "option_c": "Marks shelf", "option_d": "Columns shelf", "correct": "A"},
+  {"prompt": "Which Tableau tool lets you publish dashboards online?", "option_a": "Tableau Server", "option_b": "Tableau Prep", "option_c": "Tableau Bridge", "option_d": "Tableau Public", "correct": "A"},
+
+  {"prompt": "Type the keyword to create a parameter", "type": "input", "correct": "Create Parameter"},
+  {"prompt": "Type the keyword to create a calculated field", "type": "input", "correct": "Create Calculated Field"},
+  {"prompt": "Type the pane where you find 'Show Me' suggestions", "type": "input", "correct": "Show Me panel"},
+  {"prompt": "Type the area where you drag fields for columns", "type": "input", "correct": "Columns shelf"},
+  {"prompt": "Type the area where you drag fields for rows", "type": "input", "correct": "Rows shelf"}
+]

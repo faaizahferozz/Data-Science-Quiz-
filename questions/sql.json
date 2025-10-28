@@ -1,0 +1,54 @@
+[
+  {"prompt": "Which SQL keyword is used to retrieve data from a database?", "option_a": "GET", "option_b": "SELECT", "option_c": "FETCH", "option_d": "PULL", "correct": "B"},
+  {"prompt": "Which SQL clause is used to filter results?", "option_a": "FILTER", "option_b": "WHERE", "option_c": "HAVING", "option_d": "ORDER BY", "correct": "B"},
+  {"prompt": "Which SQL function returns the number of rows?", "option_a": "SUM()", "option_b": "COUNT()", "option_c": "ROWS()", "option_d": "SIZE()", "correct": "B"},
+  {"prompt": "Which command is used to remove all records from a table but not the table itself?", "option_a": "DROP", "option_b": "DELETE", "option_c": "TRUNCATE", "option_d": "REMOVE", "correct": "C"},
+  {"prompt": "Which keyword sorts the result set?", "option_a": "SORT", "option_b": "ORDER BY", "option_c": "GROUP BY", "option_d": "RANK", "correct": "B"},
+  {"prompt": "Which SQL statement is used to update data?", "option_a": "MODIFY", "option_b": "CHANGE", "option_c": "UPDATE", "option_d": "ALTER", "correct": "C"},
+  {"prompt": "What keyword is used to combine rows from two or more tables based on related columns?", "option_a": "JOIN", "option_b": "COMBINE", "option_c": "MERGE", "option_d": "UNITE", "correct": "A"},
+  {"prompt": "Which SQL constraint ensures all values in a column are unique?", "option_a": "UNIQUE", "option_b": "NOT NULL", "option_c": "CHECK", "option_d": "PRIMARY", "correct": "A"},
+  {"prompt": "Which SQL statement adds a new record?", "option_a": "APPEND INTO", "option_b": "INSERT INTO", "option_c": "ADD INTO", "option_d": "SAVE", "correct": "B"},
+  {"prompt": "Which SQL function returns the average value?", "option_a": "AVG()", "option_b": "MEAN()", "option_c": "AVERAGE()", "option_d": "MID()", "correct": "A"},
+
+  {"prompt": "Type the SQL keyword used to remove a table permanently", "type": "input", "correct": "drop"},
+  {"prompt": "Type the SQL clause used to group records with the same values", "type": "input", "correct": "group by"},
+  {"prompt": "Type the SQL statement to select all columns from 'employees' table", "type": "input", "correct": "select * from employees;"},
+  {"prompt": "Type the SQL keyword to create a new table", "type": "input", "correct": "create table"},
+  {"prompt": "Type the SQL keyword used to delete specific rows from a table", "type": "input", "correct": "delete"},
+
+  {"prompt": "Which SQL clause is used with aggregate functions to filter groups?", "option_a": "WHERE", "option_b": "HAVING", "option_c": "GROUP", "option_d": "ORDER", "correct": "B"},
+  {"prompt": "Which function returns the largest value?", "option_a": "MAX()", "option_b": "TOP()", "option_c": "LARGEST()", "option_d": "LIMIT()", "correct": "A"},
+  {"prompt": "Which function returns the smallest value?", "option_a": "SMALL()", "option_b": "MIN()", "option_c": "BOTTOM()", "option_d": "LOWEST()", "correct": "B"},
+  {"prompt": "Which SQL statement is used to change the structure of a table?", "option_a": "ALTER TABLE", "option_b": "MODIFY TABLE", "option_c": "UPDATE TABLE", "option_d": "CHANGE TABLE", "correct": "A"},
+  {"prompt": "Which SQL constraint ensures that a column cannot have NULL values?", "option_a": "DEFAULT", "option_b": "NOT NULL", "option_c": "UNIQUE", "option_d": "PRIMARY KEY", "correct": "B"},
+
+  {"prompt": "Type the SQL keyword that combines results of two SELECT queries without duplicates", "type": "input", "correct": "union"},
+  {"prompt": "Type the SQL keyword that combines results of two SELECT queries with duplicates", "type": "input", "correct": "union all"},
+  {"prompt": "Type the SQL keyword used to sort query results alphabetically ascending by default", "type": "input", "correct": "order by"},
+  {"prompt": "Type the SQL keyword to rename a column in SELECT", "type": "input", "correct": "as"},
+  {"prompt": "Type the SQL command to remove duplicates from results", "type": "input", "correct": "select distinct"},
+
+  {"prompt": "Which type of JOIN returns all rows from both tables?", "option_a": "INNER JOIN", "option_b": "LEFT JOIN", "option_c": "RIGHT JOIN", "option_d": "FULL OUTER JOIN", "correct": "D"},
+  {"prompt": "Which JOIN returns all rows from the left table and matched rows from the right?", "option_a": "LEFT JOIN", "option_b": "INNER JOIN", "option_c": "RIGHT JOIN", "option_d": "FULL JOIN", "correct": "A"},
+  {"prompt": "Which JOIN returns only matching rows from both tables?", "option_a": "INNER JOIN", "option_b": "OUTER JOIN", "option_c": "LEFT JOIN", "option_d": "RIGHT JOIN", "correct": "A"},
+  {"prompt": "Which SQL keyword is used to add a column?", "option_a": "UPDATE", "option_b": "INSERT", "option_c": "ALTER TABLE", "option_d": "ADD COLUMN", "correct": "C"},
+  {"prompt": "Which SQL operator is used to check for a range of values?", "option_a": "BETWEEN", "option_b": "IN", "option_c": "LIKE", "option_d": "EXISTS", "correct": "A"},
+
+  {"prompt": "Type the SQL keyword used to match a pattern in text columns", "type": "input", "correct": "like"},
+  {"prompt": "Type the SQL keyword to check if a value exists in a subquery", "type": "input", "correct": "exists"},
+  {"prompt": "Type the SQL clause that sets a condition for aggregate groups", "type": "input", "correct": "having"},
+  {"prompt": "Type the SQL statement used to remove a database", "type": "input", "correct": "drop database"},
+  {"prompt": "Type the SQL function to find total sum of a numeric column", "type": "input", "correct": "sum()"},
+
+  {"prompt": "Which SQL function returns current date and time?", "option_a": "CURRENT_DATE()", "option_b": "NOW()", "option_c": "DATE()", "option_d": "SYSDATE()", "correct": "B"},
+  {"prompt": "Which SQL function returns number of distinct values?", "option_a": "COUNT(DISTINCT ...)", "option_b": "UNIQUE()", "option_c": "COUNT(ALL ...)", "option_d": "DISTINCTCOUNT()", "correct": "A"},
+  {"prompt": "Which SQL constraint identifies a record uniquely?", "option_a": "FOREIGN KEY", "option_b": "PRIMARY KEY", "option_c": "UNIQUE", "option_d": "CHECK", "correct": "B"},
+  {"prompt": "Which SQL clause is used to combine results from multiple SELECT statements?", "option_a": "JOIN", "option_b": "UNION", "option_c": "COMBINE", "option_d": "APPEND", "correct": "B"},
+  {"prompt": "Which SQL command is used to remove a database completely?", "option_a": "DROP DATABASE", "option_b": "DELETE DATABASE", "option_c": "REMOVE DATABASE", "option_d": "TRUNCATE DATABASE", "correct": "A"},
+
+  {"prompt": "Type the SQL keyword that defines a relationship between two tables", "type": "input", "correct": "foreign key"},
+  {"prompt": "Type the SQL command to create a new database", "type": "input", "correct": "create database"},
+  {"prompt": "Type the SQL keyword to rename an existing table", "type": "input", "correct": "rename table"},
+  {"prompt": "Type the SQL function to find average of a column", "type": "input", "correct": "avg()"},
+  {"prompt": "Type the SQL keyword to count all rows including nulls", "type": "input", "correct": "count(*)"}
+]

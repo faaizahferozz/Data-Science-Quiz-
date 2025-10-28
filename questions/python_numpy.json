@@ -1,0 +1,61 @@
+[
+  {"prompt": "Which function is used to create a NumPy array?", "option_a": "np.array()", "option_b": "np.newarray()", "option_c": "np.create()", "option_d": "np.makearray()", "correct": "A"},
+  {"prompt": "NumPy is mainly used for what purpose?", "option_a": "Machine Learning", "option_b": "Numerical Computation", "option_c": "Data Visualization", "option_d": "Web Development", "correct": "B"},
+  {"prompt": "Which of the following is a valid way to import NumPy?", "option_a": "import numpy as np", "option_b": "import np as numpy", "option_c": "from numpy import all", "option_d": "numpy.import()", "correct": "A"},
+  {"prompt": "What is the type of object returned by np.array()?", "option_a": "list", "option_b": "ndarray", "option_c": "tuple", "option_d": "DataFrame", "correct": "B"},
+  {"prompt": "Which method returns the shape (rows, columns) of an array?", "option_a": "shape", "option_b": "reshape", "option_c": "size", "option_d": "dim", "correct": "A"},
+  
+  {"prompt": "Type the function to create a NumPy array of zeros", "type": "input", "correct": "zeros"},
+  {"prompt": "Type the function to create an array of ones", "type": "input", "correct": "ones"},
+  {"prompt": "Type the function to create an array with random numbers", "type": "input", "correct": "random.rand"},
+  {"prompt": "Type the function to get the data type of an array", "type": "input", "correct": "dtype"},
+  {"prompt": "Type the function to reshape an array", "type": "input", "correct": "reshape"},
+
+  {"prompt": "Which method gives the number of elements in an array?", "option_a": "len()", "option_b": "count()", "option_c": "size", "option_d": "shape", "correct": "C"},
+  {"prompt": "Which function creates a sequence of evenly spaced numbers?", "option_a": "np.linspace()", "option_b": "np.arange()", "option_c": "np.range()", "option_d": "np.seq()", "correct": "B"},
+  {"prompt": "Which function generates linearly spaced numbers?", "option_a": "np.linspace()", "option_b": "np.arange()", "option_c": "np.series()", "option_d": "np.spacing()", "correct": "A"},
+  {"prompt": "Which method returns the maximum value in an array?", "option_a": "max()", "option_b": "np.max()", "option_c": "maximum()", "option_d": "np.maximum()", "correct": "B"},
+  {"prompt": "Which method returns the minimum value?", "option_a": "np.minimum()", "option_b": "min()", "option_c": "np.min()", "option_d": "np.lower()", "correct": "C"},
+
+  {"prompt": "Type the function to create an identity matrix", "type": "input", "correct": "eye"},
+  {"prompt": "Type the function to create evenly spaced values within a range", "type": "input", "correct": "linspace"},
+  {"prompt": "Type the method to flatten an array", "type": "input", "correct": "flatten"},
+  {"prompt": "Type the method to transpose an array", "type": "input", "correct": "transpose"},
+  {"prompt": "Type the attribute to get array dimensions", "type": "input", "correct": "ndim"},
+
+  {"prompt": "Which function stacks arrays vertically?", "option_a": "np.vstack()", "option_b": "np.hstack()", "option_c": "np.stack()", "option_d": "np.combine()", "correct": "A"},
+  {"prompt": "Which function stacks arrays horizontally?", "option_a": "np.vstack()", "option_b": "np.hstack()", "option_c": "np.stack()", "option_d": "np.concat()", "correct": "B"},
+  {"prompt": "Which method returns the mean of array elements?", "option_a": "np.mean()", "option_b": "np.avg()", "option_c": "np.average()", "option_d": "np.median()", "correct": "A"},
+  {"prompt": "Which function gives standard deviation?", "option_a": "np.std()", "option_b": "np.variance()", "option_c": "np.mean()", "option_d": "np.sum()", "correct": "A"},
+  {"prompt": "Which method finds unique elements?", "option_a": "np.unique()", "option_b": "np.distinct()", "option_c": "np.find()", "option_d": "np.set()", "correct": "A"},
+
+  {"prompt": "Type the function to create a range of numbers from 0 to 9", "type": "input", "correct": "arange"},
+  {"prompt": "Type the function to get sum of all elements", "type": "input", "correct": "sum"},
+  {"prompt": "Type the function to find median", "type": "input", "correct": "median"},
+  {"prompt": "Type the function to concatenate arrays", "type": "input", "correct": "concatenate"},
+  {"prompt": "Type the function to save an array to a .npy file", "type": "input", "correct": "save"},
+
+  {"prompt": "Which attribute gives memory size of array elements?", "option_a": "itemsize", "option_b": "size", "option_c": "nbytes", "option_d": "dtype", "correct": "A"},
+  {"prompt": "Which function computes dot product of two arrays?", "option_a": "np.multiply()", "option_b": "np.dot()", "option_c": "np.cross()", "option_d": "np.matmul()", "correct": "B"},
+  {"prompt": "Which function performs matrix multiplication?", "option_a": "np.multiply()", "option_b": "np.dot()", "option_c": "np.matmul()", "option_d": "np.product()", "correct": "C"},
+  {"prompt": "Which function sorts elements?", "option_a": "np.sort()", "option_b": "np.order()", "option_c": "np.arrange()", "option_d": "np.sorted()", "correct": "A"},
+  {"prompt": "Which function finds cumulative sum?", "option_a": "np.add()", "option_b": "np.cumsum()", "option_c": "np.sum()", "option_d": "np.total()", "correct": "B"},
+
+  {"prompt": "Type the function to load an array from a .npy file", "type": "input", "correct": "load"},
+  {"prompt": "Type the function to compute square root of elements", "type": "input", "correct": "sqrt"},
+  {"prompt": "Type the function to compute exponential of elements", "type": "input", "correct": "exp"},
+  {"prompt": "Type the function to compute log of each element", "type": "input", "correct": "log"},
+  {"prompt": "Type the function to find element-wise power", "type": "input", "correct": "power"},
+
+  {"prompt": "Which function checks if any element is True?", "option_a": "np.any()", "option_b": "np.all()", "option_c": "np.exists()", "option_d": "np.some()", "correct": "A"},
+  {"prompt": "Which function checks if all elements are True?", "option_a": "np.any()", "option_b": "np.all()", "option_c": "np.every()", "option_d": "np.check()", "correct": "B"},
+  {"prompt": "Which attribute gives number of dimensions?", "option_a": "ndim", "option_b": "shape", "option_c": "size", "option_d": "dtype", "correct": "A"},
+  {"prompt": "Which function returns indices of non-zero elements?", "option_a": "np.nonzero()", "option_b": "np.where()", "option_c": "np.find()", "option_d": "np.locate()", "correct": "A"},
+  {"prompt": "Which method converts array elements into list?", "option_a": "tolist()", "option_b": "aslist()", "option_c": "tolist", "option_d": "to_list()", "correct": "A"},
+
+  {"prompt": "Type the function to find index of maximum value", "type": "input", "correct": "argmax"},
+  {"prompt": "Type the function to find index of minimum value", "type": "input", "correct": "argmin"},
+  {"prompt": "Type the function to slice first two columns", "type": "input", "correct": "array[:, :2]"},
+  {"prompt": "Type the function to check NaN values", "type": "input", "correct": "isnan"},
+  {"prompt": "Type the function to replace NaN with zero", "type": "input", "correct": "nan_to_num"}
+]

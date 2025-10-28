@@ -1,0 +1,97 @@
+body { 
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial; 
+  background: #f7f7fb; 
+  color: #111; 
+  margin: 0;
+  padding: 0;
+  display: block; /* important: removes the flex squish */
+  min-height: 100vh;
+}
+
+/* centers the main box nicely */
+.main-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+}
+
+.container { 
+  max-width: 900px; 
+  margin: 48px auto; 
+  padding: 24px; 
+  background: white; 
+  border-radius: 8px; 
+  box-shadow: 0 6px 20px rgba(0,0,0,0.06); 
+}
+
+.skill-btn { 
+  display:inline-block; 
+  margin:6px; 
+  padding:12px 18px; 
+  background:#0b69ff; 
+  color:white; 
+  text-decoration:none; 
+  border-radius:6px; 
+}
+
+.question { 
+  margin-bottom: 16px; 
+  padding: 12px; 
+  border-radius:6px; 
+  background:#fcfcff; 
+}
+
+.opt { 
+  cursor: pointer; 
+  user-select: none; 
+}
+
+#submit-btn { 
+  margin-top: 12px; 
+  padding:10px 16px; 
+}
+
+input[type="text"] {
+  margin-top: 10px;
+}
+
+.correct {
+  color: #047604; /* green for correct */
+  font-weight: bold;
+  background-color: #e8ffe8;
+  border-left: 4px solid #047404;
+  padding: 5px 10px;
+  border-radius: 4px;
+  margin-bottom: 6px;
+}
+
+.wrong {
+  color: #a70303; /* red for wrong */
+  font-weight: bold;
+  background-color: #ffe8e8;
+  border-left: 4px solid #ea0606;
+  padding: 5px 10px;
+  border-radius: 4px;
+  margin-bottom: 6px;
+}
+
+#result ol {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+#result li {
+  transition: all 0.3s ease-in-out;
+}
+
+/* footer styles */
+footer {
+  text-align: center;
+  padding: 12px;
+  color: #ffffff;
+  font-size: 14px;
+  opacity: 0.8;
+  margin-top: 20px;
+}
